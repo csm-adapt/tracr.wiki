@@ -9,14 +9,19 @@ Andrew Petersen (apeterse@mines.edu)
 
 ## Development Discussion
 
-    tracr  
-      +- bin/  
-      +- doc/  
-      +- test/  
-      +- tracr/  
-      |  +- io/  
-      |  +- poreid/  
-      |  +- threshold/  
-      +- setup.py  
-      +- README  
-      +- LICENSE  
+    tracr
+      +- bin/
+      +- doc/
+      +- test/
+      +- tracr/
+      |  +- distribution/
+      |  |  +- orientation.py
+      |  |  +- pair_correlation.py
+      |  +- io/
+      |  +- poreid/
+      |  +- threshold/
+      |  +- transform/
+      |     +- cylindrical.py
+      +- setup.py
+      +- README
+      +- LICENSE
