@@ -23,6 +23,7 @@ Andrew Petersen (apeterse@mines.edu)
       |  |  +- tif/
       |  |     +- read.py
       |  |     +- write.py
+      |  |     +- util.py # split into frames, combine into stacked, etc.
       |  +- metrics/
       |  |  +- com.py
       |  |  +- volume.py
