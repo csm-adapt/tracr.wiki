@@ -21,6 +21,8 @@ Andrew Petersen (apeterse@mines.edu)
       |  |  +- read.py
       |  |  +- write.py
       |  |  +- tif/
+      |  |     +- read.py
+      |  |     +- write.py
       |  +- metrics/
       |  |  +- com.py
       |  |  +- volume.py
