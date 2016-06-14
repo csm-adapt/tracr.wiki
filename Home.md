@@ -15,10 +15,15 @@ Andrew Petersen (apeterse@mines.edu)
       +- test/
       +- tracr/
       |  +- distribution/
-      |  |  +- orientation.py
       |  |  +- pair_correlation.py
       |  +- io/
-      |  +- poreid/
+      |  |  +- read.py
+      |  |  +- write.py
+      |  |  +- tif/
+      |  +- metrics/
+      |  |  +- com.py
+      |  |  +- volume.py
+      |  |  +- orientation.py
       |  +- threshold/
       |  +- transform/
       |     +- cylindrical.py
