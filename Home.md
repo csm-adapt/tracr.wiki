@@ -11,6 +11,7 @@ Andrew Petersen (apeterse@mines.edu)
 
     tracr/
       +- bin/
+      |  +- threshold/ # Andy's MATLAB thresholding routine
       +- doc/
       +- test/
       +- tracr/
@@ -29,8 +30,9 @@ Andrew Petersen (apeterse@mines.edu)
       |  |  +- volume.py
       |  |  +- eccentricity.py
       |  +- transform/
-      |     +- cylindrical.py
-      |     +- threshold.py
+      |  |  +- cylindrical.py
+      |  |  +- threshold.py
+      |  +- tracr.py
       +- setup.py
       +- README
       +- LICENSE
