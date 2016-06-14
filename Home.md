@@ -16,6 +16,7 @@ Andrew Petersen (apeterse@mines.edu)
       +- tracr/
       |  +- distribution/
       |  |  +- pair_correlation.py
+      |  |  +- orientation.py
       |  +- io/
       |  |  +- read.py
       |  |  +- write.py
@@ -23,7 +24,7 @@ Andrew Petersen (apeterse@mines.edu)
       |  +- metrics/
       |  |  +- com.py
       |  |  +- volume.py
-      |  |  +- orientation.py
+      |  |  +- eccentricity.py
       |  +- threshold/
       |  +- transform/
       |     +- cylindrical.py
