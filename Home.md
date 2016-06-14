@@ -6,6 +6,7 @@ Tomography Reconstruction Analysis and Characterization Routines (tracr) are mod
 
 Branden Kappes (bkappes@mines.edu)  
 Andrew Petersen (apeterse@mines.edu)  
+Henry Geerlings (henrygeerlings@mines.edu)
 
 ## Development Discussion
 
