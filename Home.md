@@ -9,7 +9,7 @@ Andrew Petersen (apeterse@mines.edu)
 
 ## Development Discussion
 
-    tracr
+    tracr/
       +- bin/
       +- doc/
       +- test/
@@ -28,9 +28,9 @@ Andrew Petersen (apeterse@mines.edu)
       |  |  +- com.py
       |  |  +- volume.py
       |  |  +- eccentricity.py
-      |  +- threshold/
       |  +- transform/
       |     +- cylindrical.py
+      |     +- threshold.py
       +- setup.py
       +- README
       +- LICENSE
