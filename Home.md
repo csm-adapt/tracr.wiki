@@ -12,22 +12,33 @@ Henry Geerlings (henrygeerlings@mymail.mines.edu)
 
     tracr/
       +- bin/
-      |  +- threshold/ # Andy's MATLAB thresholding routine
       +- doc/
+      |  +- tracr.md (other documentation files added if needed)
       +- test/
+      |  +- __init__.py
+      |  +- test_read.py (x)
+      |  +- test_feature.py (x)
+      |  +- test_otsu.py
       +- tracr/
+      |  +- base/
+      |  |  +- __init__.py
+      |  |  +- feature.py
       |  +- distribution/
       |  |  +- pair_correlation.py
       |  |  +- orientation.py
       |  +- io/
       |  |  +- read.py
       |  |  +- write.py
+      |  |  +- util.py
       |  |  +- tif/
       |  |     +- read.py
-      |  |     +- write.py
-      |  |     +- util.py # split into frames, combine into stacked, etc.
+      |  |  +- dcm/
+      |  |     +- read.py
+      |  |  += hdf5/
+      |  |     +- read.py
       |  +- metrics/
       |  |  +- com.py
+      |  |  +- distance.py
       |  |  +- volume.py
       |  |  +- eccentricity.py
       |  +- transform/
