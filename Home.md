@@ -32,7 +32,7 @@ Henry Geerlings (henrygeerlings@mymail.mines.edu)
       |  |     +- read.py
       |  |  +- dcm/
       |  |     +- read.py
-      |  |  += hdf5/
+      |  |  +- hdf5/
       |  |     +- read.py
       |  +- segmentation
       |  |  +- threshold
