@@ -15,13 +15,11 @@ Henry Geerlings (henrygeerlings@mymail.mines.edu)
       +- doc/
       |  +- tracr.md (other documentation files added if needed)
       +- test/
-      |  +- __init__.py
       |  +- test_read.py (x)
       |  +- test_feature.py (x)
-      |  +- test_otsu.py
+      |  +- test_threshold.py
       +- tracr/
       |  +- base/
-      |  |  +- __init__.py
       |  |  +- feature.py
       |  +- distribution/
       |  |  +- pair_correlation.py
@@ -36,14 +34,15 @@ Henry Geerlings (henrygeerlings@mymail.mines.edu)
       |  |     +- read.py
       |  |  += hdf5/
       |  |     +- read.py
+      |  +- segmentation
+      |  |  +- threshold
+      |  |  |  +- otsu.py
+      |  |  +- label
       |  +- metrics/
       |  |  +- com.py
       |  |  +- distance.py
       |  |  +- volume.py
       |  |  +- eccentricity.py
-      |  +- transform/
-      |  |  +- cylindrical.py
-      |  |  +- threshold.py
       |  +- tracr.py
       +- setup.py
       +- README
